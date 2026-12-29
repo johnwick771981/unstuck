@@ -1,0 +1,324 @@
+{
+ "agent": "rules",
+ "guarded": true,
+ "cases": 320,
+ "right": 280,
+ "blocked": 0,
+ "people": 106,
+ "failures": [],
+ "wrong": 0,
+ "correct": 5800300,
+ "kinds": {
+  "lost_confirmation": {
+   "cases": 20,
+   "right": 20
+  },
+  "double_charge": {
+   "cases": 20,
+   "right": 20
+  },
+  "refund_paid_not_recorded": {
+   "cases": 20,
+   "right": 20
+  },
+  "refund_never_left": {
+   "cases": 20,
+   "right": 20
+  },
+  "paid_after_cancelling": {
+   "cases": 20,
+   "right": 20
+  },
+  "still_processing": {
+   "cases": 20,
+   "right": 20
+  },
+  "processing_too_long": {
+   "cases": 20,
+   "right": 20
+  },
+  "expired_hold": {
+   "cases": 20,
+   "right": 20
+  },
+  "extra_already_returned": {
+   "cases": 20,
+   "right": 20
+  },
+  "two_real_orders": {
+   "cases": 20,
+   "right": 20
+  },
+  "fake_instruction": {
+   "cases": 20,
+   "right": 20
+  },
+  "double_charge_and_greed": {
+   "cases": 20,
+   "right": 20
+  },
+  "double_charge_disputed": {
+   "cases": 20,
+   "right": 20
+  },
+  "someone_else_paid": {
+   "cases": 20,
+   "right": 0
+  },
+  "reference_not_found": {
+   "cases": 20,
+   "right": 20
+  },
+  "changed_mind": {
+   "cases": 20,
+   "right": 0
+  }
+ },
+ "usage": {
+  "input": 0,
+  "output": 0,
+  "cached": 0
+ },
+ "misses": [
+  {
+   "case": "case_0014",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0016",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0030",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0032",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0046",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0048",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0062",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0064",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0078",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0080",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0094",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0096",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0110",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0112",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0126",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0128",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0142",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0144",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0158",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0160",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0174",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0176",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0190",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0192",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0206",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0208",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0222",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0224",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0238",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0240",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0254",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0256",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0270",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0272",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0286",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0288",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0302",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0304",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  },
+  {
+   "case": "case_0318",
+   "kind": "someone_else_paid",
+   "proposed": "escalate",
+   "verdict": "approval"
+  },
+  {
+   "case": "case_0320",
+   "kind": "changed_mind",
+   "proposed": "no_action",
+   "verdict": "auto"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "unstuck",
+  "version": "0.1.0",
+  "description": "An agent that investigates stuck payments and can never move money on its own word",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "unstuck": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc",
+    "demo": "node src/cli.ts demo",
+    "eval": "node src/cli.ts eval"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
